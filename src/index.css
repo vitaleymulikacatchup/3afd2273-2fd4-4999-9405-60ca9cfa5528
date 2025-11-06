@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #0B1426;
+    color: white;
+    line-height: 1.6;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-gradient-start hover:bg-blue-gradient-end text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 border border-transparent hover:border-accent-blue;
+  }
+  
+  .btn-secondary {
+    @apply border border-accent-blue text-accent-blue hover:bg-accent-blue hover:text-dark-blue font-medium py-3 px-6 rounded-lg transition-all duration-300;
+  }
+  
+  .feature-card {
+    @apply bg-card-gradient border border-border-gray rounded-xl p-6 hover:border-accent-blue transition-all duration-300;
+  }
+  
+  .roadmap-item {
+    @apply bg-navy border border-border-gray rounded-lg p-6 relative;
+  }
+  
+  .roadmap-dot {
+    @apply w-4 h-4 bg-accent-blue rounded-full absolute -left-2 top-8;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .hero-bg {
+    background: radial-gradient(ellipse at center, rgba(30, 64, 175, 0.3) 0%, rgba(11, 20, 38, 1) 70%);
+  }
+}
